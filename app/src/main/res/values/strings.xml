@@ -1,3 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">PokeTrainer</string>
+    <string name="app_name">PokéTrainer</string>
+    <!-- comunes -->
+    <string name="retry">Reintentar</string>
+    <string name="back_button">Volver</string>
+    <string name="cancel">Cancelar</string>
+    <string name="refresh">Actualizar</string>
+    <string name="modified">Modificado</string>
+    <string name="cd_back">Atrás</string>
+    <string name="cd_close">Cerrar</string>
+    <string name="cd_edit">Editar</string>
+    <string name="cd_release">Liberar</string>
+    <!-- campos -->
+    <string name="field_email">Email</string>
+    <string name="field_password">Contraseña</string>
+    <string name="field_confirm">Confirmar contraseña</string>
+    <string name="field_name">Nombre</string>
+    <string name="field_region">Región</string>
+    <string name="field_pokemon_name">Nombre del Pokémon</string>
+    <string name="field_type">Tipo</string>
+    <string name="field_level">Nivel</string>
+    <!-- navegación -->
+    <string name="nav_team">Mi equipo</string>
+    <string name="nav_trainers">Entrenadores</string>
+    <string name="nav_profile">Perfil</string>
+    <!-- splash y auth -->
+    <string name="splash_title">PokéTrainer</string>
+    <string name="splash_tagline">Atrápalos a todos</string>
+    <string name="splash_checking">Revisando tu sesión…</string>
+    <string name="login_title">¡Bienvenido, entrenador!</string>
+    <string name="login_subtitle">Inicia sesión para ver tu equipo</string>
+    <string name="login_button">Iniciar sesión</string>
+    <string name="login_register">¿No tienes cuenta? Regístrate</string>
+    <string name="register_title">Crear cuenta</string>
+    <string name="register_button">Crear cuenta</string>
+    <!-- mi equipo -->
+    <string name="team_count">%1$d Pokémon capturados</string>
+    <string name="team_catch">Capturar</string>
+    <string name="team_empty">Aún no has capturado ningún Pokémon</string>
+    <string name="team_catch_first">Capturar mi primer Pokémon</string>
+    <string name="release_title">¿Liberar a %1$s?</string>
+    <string name="release_text">Esta acción no se puede deshacer.</string>
+    <string name="release_confirm">Liberar</string>
+    <!-- crear / editar -->
+    <string name="create_title">Capturar Pokémon</string>
+    <string name="edit_title">Editar Pokémon</string>
+    <string name="create_info">El tipo y la imagen se completan desde PokéAPI.</string>
+    <string name="catch_button">Capturar</string>
+    <string name="save_changes">Guardar cambios</string>
+    <string name="unsaved_changes">%1$d cambios sin guardar</string>
+    <string name="discard_title">¿Descartar cambios?</string>
+    <string name="discard_text">Perderás lo que no has guardado.</string>
+    <string name="discard_confirm">Descartar</string>
+    <!-- detalle de pokémon -->
+    <string name="detail_level">Nivel</string>
+    <string name="detail_trainer">Entrenador</string>
+    <string name="detail_region">Región</string>
+    <string name="detail_captured">Capturado</string>
+    <string name="pokemon_not_found">Este Pokémon ya no existe</string>
+    <!-- entrenadores -->
+    <string name="trainers_empty">Todavía no hay entrenadores</string>
+    <string name="trainer_you">Tú</string>
+    <string name="trainer_no_pokemon">Aún sin Pokémon</string>
+    <string name="trainer_pokemon_count">%1$s · %2$d Pokémon</string>
+    <string name="trainer_not_found">Entrenador no encontrado</string>
+    <string name="trainer_total">Pokémon</string>
+    <string name="trainer_since_label">Entrenador desde</string>
+    <string name="edit_profile">Editar perfil</string>
+    <!-- perfil -->
+    <string name="profile_title">Mi perfil</string>
+    <string name="logout">Cerrar sesión</string>
+    <string name="logout_title">¿Cerrar sesión?</string>
+    <string name="logout_text">Tendrás que iniciar sesión otra vez.</string>
+    <string name="danger_zone">Zona de peligro</string>
+    <string name="delete_account">Eliminar mi cuenta</string>
+    <string name="delete_title">¿Eliminar tu cuenta?</string>
+    <string name="delete_text">Se borrarán tu cuenta y todos tus Pokémon. Escribe %1$s para confirmar.</string>
+    <string name="delete_word">ELIMINAR</string>
+    <string name="delete_confirm">Eliminar</string>
 </resources>
